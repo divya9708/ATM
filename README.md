@@ -1,6 +1,6 @@
 # ATM
 
-# Case Study 6: ATM Transaction Sequence Simulation
+# Case Study 7: ATM Transaction Sequence Simulation
 
 ## 1. Problem Statement
 
